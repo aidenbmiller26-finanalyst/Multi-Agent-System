@@ -1,0 +1,50 @@
+# ---- Secrets & local config ----
+.env
+.env.*
+!.env.example
+.claude/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+.venv-mcp/
+venv/
+env/
+ENV/
+
+# ---- Build / compiled outputs ----
+build/
+dist/
+*.exe
+*.dll
+*.so
+*.class
+
+# ---- Databases ----
+*.sqlite
+*.sqlite3
+*.db
+
+# ---- Logs & runtime output ----
+logs/
+*.log
+
+# ---- IDE / editor ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- OS ----
+.DS_Store
+Thumbs.db

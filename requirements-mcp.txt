@@ -1,0 +1,13 @@
+# Dependencies for the Claude Desktop MCP server (mcp_server.py).
+# Install in a SEPARATE Python 3.12 venv — the official MCP SDK needs Python >= 3.10,
+# while the project's main .venv is 3.9:
+#
+#   python3.12 -m venv .venv-mcp
+#   .venv-mcp/bin/pip install -r requirements-mcp.txt
+#
+# The pipeline modules are imported by mcp_server.py, so their deps live here too.
+mcp[cli]>=1.2
+anthropic>=0.92.0
+langgraph>=0.2.0
+pydantic>=2.0
+python-dotenv>=1.0

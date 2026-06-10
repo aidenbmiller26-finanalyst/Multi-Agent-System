@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "competitive-research": {
+      "command": "/Users/jamilbm/Multi-Agent System/.venv-mcp/bin/python",
+      "args": ["/Users/jamilbm/Multi-Agent System/mcp_server.py"],
+      "env": {
+        "ANTHROPIC_API_KEY": "sk-ant-..."
+      }
+    }
+  }
+}
